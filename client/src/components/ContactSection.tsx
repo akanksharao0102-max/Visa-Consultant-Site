@@ -1,3 +1,4 @@
+import { CONTACT_SUCCESS_MESSAGE } from "@/lib/contactMessages";
 import { motion } from "framer-motion";
 import { Phone, Mail, MapPin, Clock, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -44,7 +45,7 @@ export default function ContactSection() {
   const onSubmit = (data: ContactFormData) => {
     toast({
       title: "Message Sent!",
-      description: "Thank you for contacting us. We'll get back to you within 24 hours.",
+      description: CONTACT_SUCCESS_MESSAGE,
     });
     reset();
   };
