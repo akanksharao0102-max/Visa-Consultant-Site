@@ -107,7 +107,7 @@ export default function ContactSection() {
             className="lg:col-span-3"
           >
             <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-sm border border-gray-100">
-              <h3 className="text-xl font-bold text-[#032b66] mb-6">Send us a Message</h3>
+              <h3 className="text-xl font-bold text-[#032b66] mb-6">Send us a message</h3>
               <form onSubmit={handleSubmit(onSubmit)} className="space-y-5" data-testid="form-contact">
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
