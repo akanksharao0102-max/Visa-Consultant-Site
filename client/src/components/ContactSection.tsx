@@ -58,7 +58,7 @@ export default function ContactSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <span className="inline-block text-sm font-semibold text-[#046bd2] uppercase tracking-wider mb-3">Get In Touch</span>
+          <span className="inline-block text-sm font-semibold text-[#046bd2] uppercase tracking-wider mb-3">Reach Us</span>
           <h2 className="text-3xl lg:text-4xl font-bold text-[#032b66] mb-4" data-testid="text-contact-title">
             Start Your Journey Today
           </h2>
@@ -107,7 +107,7 @@ export default function ContactSection() {
             className="lg:col-span-3"
           >
             <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-sm border border-gray-100">
-              <h3 className="text-xl font-bold text-[#032b66] mb-6">Send us a Message</h3>
+              <h3 className="text-xl font-bold text-[#032b66] mb-6">Send Your Message</h3>
               <form onSubmit={handleSubmit(onSubmit)} className="space-y-5" data-testid="form-contact">
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
