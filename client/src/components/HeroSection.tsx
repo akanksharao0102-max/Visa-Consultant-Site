@@ -22,7 +22,7 @@ export default function HeroSection() {
           >
             <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm rounded-full px-4 py-2 mb-6" data-testid="badge-hero">
               <Award className="w-4 h-4 text-yellow-400" />
-              <span className="text-white/90 text-sm font-medium">Trusted by 500+ Students Worldwide</span>
+              <span className="text-white/90 text-sm font-medium">Trusted by 1000+ Students Worldwide</span>
             </div>
 
             <h1 className="text-4xl lg:text-6xl font-bold text-white leading-tight mb-6" data-testid="text-hero-title">
