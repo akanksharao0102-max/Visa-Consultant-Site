@@ -47,7 +47,7 @@ export default function ServicesSection() {
           viewport={{ once: true }}
           className="text-center mb-16"
         >
-          <span className="inline-block text-sm font-semibold text-[#046bd2] uppercase tracking-wider mb-3">Our Services</span>
+          <span className="inline-block text-sm font-semibold text-[#046bd2] uppercase tracking-wider mb-3">What We Offer</span>
           <h2 className="text-3xl lg:text-4xl font-bold text-[#032b66] mb-4" data-testid="text-services-title">
             Comprehensive Visa & Education Services
           </h2>
