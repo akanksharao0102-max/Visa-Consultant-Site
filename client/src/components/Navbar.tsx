@@ -167,7 +167,7 @@ export default function Navbar() {
               ))}
               <div className="pt-3">
                 <Button className="w-full" asChild>
-                  <a href="#contact" onClick={() => setMobileOpen(false)}>Free Consultation</a>
+                  <a href="#contact" onClick={() => setMobileOpen(false)}>contextqa Consultation</a>
                 </Button>
               </div>
             </div>
