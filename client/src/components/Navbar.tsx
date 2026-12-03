@@ -43,7 +43,7 @@ export default function Navbar() {
 
   return (
     <>
-      <div className="bg-[#032b66] text-white text-sm hidden lg:block" data-testid="top-bar">
+      <div className="bg-[#032b66] text-white text-xs hidden lg:block" data-testid="top-bar">
         <div className="max-w-7xl mx-auto px-6 py-2 flex items-center justify-between gap-4">
           <div className="flex items-center gap-6 flex-wrap">
             <a href="tel:+918401261234" className="flex items-center gap-2 opacity-90 transition-opacity" data-testid="link-phone-ahm">
