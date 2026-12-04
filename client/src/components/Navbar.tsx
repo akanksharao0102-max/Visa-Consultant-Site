@@ -36,7 +36,7 @@ const navItems = [
             { label: "Study in Italy", href: "#countries" },
     ]
   },
-  { label: "Testimonials", href: "#testimonials" },
+  { label: "Reviews", href: "#testimonials" },
   { label: "Contact", href: "#contact" },
 ];
 
