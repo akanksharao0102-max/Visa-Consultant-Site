@@ -34,10 +34,12 @@ const navItems = [
       { label: "Study in Ireland", href: "#countries" },
             { label: "Study in France", href: "#countries" },
             { label: "Study in Italy", href: "#countries" },
+      { label: "Study in Spain", href: "#countries" },
+      { label: "Study in Japan", href: "#countries" },
     ]
   },
   { label: "Reviews", href: "#testimonials" },
-  { label: "Contact", href: "#contact" },
+  { label: "Contact Us", href: "#contact" },
 ];
 
 export default function Navbar() {
