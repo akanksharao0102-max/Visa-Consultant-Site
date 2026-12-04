@@ -37,7 +37,7 @@ export default function CountriesSection() {
           viewport={{ once: true }}
           className="text-center mb-12"
         >
-          <span className="inline-block text-sm font-semibold text-[#046bd2] uppercase tracking-wider mb-3">Destinations</span>
+          <span className="inline-block text-sm font-semibold text-[#046bd2] uppercase tracking-wider mb-3">Study Destinations</span>
           <h2 className="text-3xl lg:text-4xl font-bold text-[#032b66] mb-4" data-testid="text-countries-title">
             Countries We Serve
           </h2>

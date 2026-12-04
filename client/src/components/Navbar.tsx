@@ -4,7 +4,7 @@ import { SiFacebook, SiInstagram, SiLinkedin, SiYoutube } from "react-icons/si";
 import { Button } from "@/components/ui/button";
 
 const navItems = [
-  { label: "Home", href: "#home" },
+{ label: "Home Page", href: "#home" },
   {
     label: "About ", href: "#about",
     children: [
@@ -14,7 +14,7 @@ const navItems = [
     ]
   },
   {
-    label: "Services", href: "#services",
+    label: "Our Services", href: "#services",
     children: [
       { label: "Overseas Education", href: "#services", icon: GraduationCap },
       { label: "Coaching", href: "#services", icon: BookOpen },
@@ -23,7 +23,7 @@ const navItems = [
     ]
   },
   {
-    label: "Countries", href: "#countries",
+    label: "Destinations", href: "#countries",
     children: [
       { label: "Study in USA", href: "#countries" },
       { label: "Study in UK", href: "#countries" },
@@ -35,8 +35,8 @@ const navItems = [
             { label: "Study in France", href: "#countries" },
     ]
   },
-  { label: "Testimonials", href: "#testimonials" },
-  { label: "Contact", href: "#contact" },
+  { label: "Reviews", href: "#testimonials" },
+ { label: "Contact Us", href: "#contact" },
 ];
 
 export default function Navbar() {
