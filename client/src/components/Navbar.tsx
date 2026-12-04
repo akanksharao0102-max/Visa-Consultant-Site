@@ -34,6 +34,7 @@ const navItems = [
       { label: "Study in Ireland", href: "#countries" },
             { label: "Study in France", href: "#countries" },
             { label: "Study in Italy", href: "#countries" },
+      { label: "Study in Spain", href: "#countries" },
     ]
   },
   { label: "Reviews", href: "#testimonials" },
