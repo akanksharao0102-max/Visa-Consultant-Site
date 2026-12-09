@@ -78,7 +78,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold text-sm mb-4 uppercase tracking-wider">Quick Links</h3>
+            <h3 className="font-semibold text-sm mb-4 uppercase tracking-wider">Fast Links</h3>
             <ul className="space-y-2.5">
               {quickLinks.map((link) => (
                 <li key={link.label}>
