@@ -37,7 +37,7 @@ const navItems = [
     ]
   },
   { label: "Reviews", href: "#testimonials" },
-  { label: "Contact", href: "#contact" },
+  { label: "Contact Now", href: "#Contact Now" },
 ];
 
 export default function Navbar() {
