@@ -43,8 +43,8 @@ export default function ContactSection() {
 
   const onSubmit = (data: ContactFormData) => {
     toast({
-      title: "Message Sent!",
-      description: "Thank you for contacting us. We'll get back to you within 24 hours.",
+      title: "Thanks, we have received your enquiry",
+      description: "A visa consultant will call you back within 2 working hours.",
     });
     reset();
   };
