@@ -41,10 +41,19 @@ export default function ContactSection() {
   const { toast } = useToast();
   const { register, handleSubmit, reset, formState: { errors } } = useForm<ContactFormData>();
 
-  const onSubmit = (data: ContactFormData) => {
+  const onSubmit = async (data: ContactFormData) => {
+    const res = await fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data),
+    });
+    if (!res.ok) {
+      toast({ title: "Could not send", description: "Please fill in all required fields.", variant: "destructive" });
+      return;
+    }
     toast({
-      title: "Message Sent!",
-      description: "Thank you for contacting us. We'll get back to you within 24 hours.",
+      title: "Enquiry Submitted",
+      description: "Thank you! A visa consultant will call you within 2 working hours.",
     });
     reset();
   };
@@ -107,12 +116,12 @@ export default function ContactSection() {
             className="lg:col-span-3"
           >
             <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-sm border border-gray-100">
-              <h3 className="text-xl font-bold text-[#032b66] mb-6">Send us a Message</h3>
+              <h3 className="text-xl font-bold text-[#032b66] mb-6">Request a Free Consultation</h3>
               <form onSubmit={handleSubmit(onSubmit)} className="space-y-5" data-testid="form-contact">
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div>
                     <Input
-                      placeholder="Full Name"
+                      placeholder="Your Name"
                       {...register("name", { required: true })}
                       className={errors.name ? "border-red-400" : ""}
                       data-testid="input-name"
@@ -122,7 +131,7 @@ export default function ContactSection() {
                     <Input
                       type="email"
                       placeholder="Email Address"
-                      {...register("email", { required: true })}
+                      {...register("email", { required: "Email is required", pattern: { value: /^[^@\s]+@[^@\s]+\.[^@\s]+$/, message: "Enter a valid email address" } })}
                       className={errors.email ? "border-red-400" : ""}
                       data-testid="input-email"
                     />
@@ -132,7 +141,7 @@ export default function ContactSection() {
                   <div>
                     <Input
                       placeholder="Phone Number"
-                      {...register("phone", { required: true })}
+                      {...register("phone", { required: "Phone Number is required", pattern: { value: /^\+?[0-9 ]{10,15}$/, message: "Enter a valid phone number" } })}
                       className={errors.phone ? "border-red-400" : ""}
                       data-testid="input-phone"
                     />
@@ -161,7 +170,7 @@ export default function ContactSection() {
                 />
                 <Button type="submit" className="w-full sm:w-auto px-8" data-testid="button-submit-contact">
                   <Send className="w-4 h-4 mr-2" />
-                  Send Message
+                  Submit Enquiry
                 </Button>
               </form>
             </div>

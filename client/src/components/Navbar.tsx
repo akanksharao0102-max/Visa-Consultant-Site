@@ -36,8 +36,11 @@ const navItems = [
             { label: "Study in Italy", href: "#countries" },
     ]
   },
-  { label: "Reviews", href: "#testimonials" },
-  { label: "Contact", href: "#contact" },
+  { label: "Testimonials", href: "#testimonials" },
+  { label: "Contact Us", href: "#contact" },
+  { label: "Login", href: "/login" },
+  { label: "Sign Up", href: "/register" },
+  { label: "My Account", href: "/dashboard" },
 ];
 
 export default function Navbar() {
@@ -170,7 +173,7 @@ export default function Navbar() {
               ))}
               <div className="pt-3">
                 <Button className="w-full" asChild>
-                  <a href="#contact" onClick={() => setMobileOpen(false)}>Akanksha Consultation</a>
+                  <a href="#contact" onClick={() => setMobileOpen(false)}>Book Free Consultation</a>
                 </Button>
               </div>
             </div>
