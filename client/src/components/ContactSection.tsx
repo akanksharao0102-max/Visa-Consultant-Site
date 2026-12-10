@@ -5,6 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useForm } from "react-hook-form";
 import { useToast } from "@/hooks/use-toast";
+import { CONTACT_SUCCESS_TITLE, CONTACT_SUCCESS_DESCRIPTION } from "@/constants/messages";
 
 interface ContactFormData {
   name: string;
@@ -43,8 +44,8 @@ export default function ContactSection() {
 
   const onSubmit = (data: ContactFormData) => {
     toast({
-      title: "Message Sent!",
-      description: "Thank you for contacting us. We'll get back to you within 24 hours.",
+      title: CONTACT_SUCCESS_TITLE,
+      description: CONTACT_SUCCESS_DESCRIPTION,
     });
     reset();
   };
