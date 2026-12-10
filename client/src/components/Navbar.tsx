@@ -14,7 +14,7 @@ const navItems = [
     ]
   },
   {
-    label: "Services", href: "#services",
+    label: "Our Services", href: "#services",
     children: [
       { label: "Overseas Education", href: "#services", icon: GraduationCap },
       { label: "Coaching", href: "#services", icon: BookOpen },
@@ -23,7 +23,7 @@ const navItems = [
     ]
   },
   {
-    label: "Countries", href: "#countries",
+    label: "Study Destinations", href: "#countries",
     children: [
       { label: "Study in USA", href: "#countries" },
       { label: "Study in UK", href: "#countries" },
@@ -36,8 +36,11 @@ const navItems = [
             { label: "Study in Italy", href: "#countries" },
     ]
   },
-  { label: "Reviews", href: "#testimonials" },
-  { label: "Contact", href: "#contact" },
+  { label: "Testimonials", href: "#testimonials" },
+  { label: "Get in Touch", href: "#contact" },
+  { label: "Login", href: "/login" },
+  { label: "Sign Up", href: "/register" },
+  { label: "My Account", href: "/dashboard" },
 ];
 
 export default function Navbar() {
@@ -170,7 +173,7 @@ export default function Navbar() {
               ))}
               <div className="pt-3">
                 <Button className="w-full" asChild>
-                  <a href="#contact" onClick={() => setMobileOpen(false)}>Akanksha Consultation</a>
+                  <a href="#contact" onClick={() => setMobileOpen(false)}>Book Free Consultation</a>
                 </Button>
               </div>
             </div>
