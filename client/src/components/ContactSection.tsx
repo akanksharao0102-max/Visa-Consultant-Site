@@ -59,7 +59,7 @@ export default function ContactSection() {
           className="text-center mb-16"
         >
           <span className="inline-block text-sm font-semibold text-[#046bd2] uppercase tracking-wider mb-3">Get In Touch</span>
-          <h2 className="text-3xl lg:text-4xl font-bold text-[#032b66] mb-4" data-testid="text-contact-title">
+          <h2 className="text-4xl lg:text-5xl font-bold text-[#032b66] mb-4" data-testid="text-contact-title">
             Start Your Journey Today
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto text-lg">
