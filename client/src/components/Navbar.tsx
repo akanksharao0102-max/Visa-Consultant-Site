@@ -37,7 +37,7 @@ const navItems = [
     ]
   },
   { label: "Testimonials", href: "#testimonials" },
-  { label: "Contact Us", href: "#contact" },
+  { label: "Get in Touch", href: "#contact" },
   { label: "Login", href: "/login" },
   { label: "Sign Up", href: "/register" },
   { label: "My Account", href: "/dashboard" },

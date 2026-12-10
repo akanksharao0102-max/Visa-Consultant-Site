@@ -8,7 +8,7 @@ const quickLinks = [
   { label: "Our Services", href: "#services" },
   { label: "Study Destinations", href: "#countries" },
   { label: "Testimonials", href: "#testimonials" },
-  { label: "Contact Us", href: "#contact" },
+  { label: "Get in Touch", href: "#contact" },
 ];
 
 const educationLinks = [
