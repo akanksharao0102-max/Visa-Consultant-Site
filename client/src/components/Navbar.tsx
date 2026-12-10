@@ -14,7 +14,7 @@ const navItems = [
     ]
   },
   {
-    label: "Services", href: "#services",
+    label: "Our Services", href: "#services",
     children: [
       { label: "Overseas Education", href: "#services", icon: GraduationCap },
       { label: "Coaching", href: "#services", icon: BookOpen },
@@ -23,7 +23,7 @@ const navItems = [
     ]
   },
   {
-    label: "Countries", href: "#countries",
+    label: "Study Destinations", href: "#countries",
     children: [
       { label: "Study in USA", href: "#countries" },
       { label: "Study in UK", href: "#countries" },

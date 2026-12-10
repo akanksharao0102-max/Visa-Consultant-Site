@@ -5,8 +5,8 @@ import { Input } from "@/components/ui/input";
 
 const quickLinks = [
   { label: "About Us", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Countries", href: "#countries" },
+  { label: "Our Services", href: "#services" },
+  { label: "Study Destinations", href: "#countries" },
   { label: "Testimonials", href: "#testimonials" },
   { label: "Contact Us", href: "#contact" },
 ];
