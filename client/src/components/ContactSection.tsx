@@ -161,7 +161,7 @@ export default function ContactSection() {
                 />
                 <Button type="submit" className="w-full sm:w-auto px-8" data-testid="button-submit-contact">
                   <Send className="w-4 h-4 mr-2" />
-                  Send Enquiry
+                  Submit Enquiry
                 </Button>
               </form>
             </div>
