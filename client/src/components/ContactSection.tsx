@@ -39,14 +39,10 @@ const contactInfo = [
 
 export default function ContactSection() {
   const { toast } = useToast();
-  const { register, handleSubmit, reset, formState: { errors } } = useForm<ContactFormData>();
+  const { register, handleSubmit, formState: { errors } } = useForm<ContactFormData>();
 
   const onSubmit = (data: ContactFormData) => {
-    toast({
-      title: "Message Sent!",
-      description: "Thank you for contacting us. We'll get back to you within 24 hours.",
-    });
-    reset();
+    console.debug("contact form submitted", data.email);
   };
 
   return (
