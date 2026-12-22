@@ -8,7 +8,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-- name: Run ContextQA plan 2483
-  run: npx -y contextqa@1 run-plan --plan-id 2483
+      - name: Run ContextQA plan 2483
+        run: npx -y contextqa@1 run-plan --plan-id 2483
         env:
           CONTEXTQA_TOKEN: ${{ secrets.CONTEXTQA_TOKEN }}
